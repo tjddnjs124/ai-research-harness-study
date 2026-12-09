@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-10 KST",
+  "repo": "1337isnot1337/solved-conjectures",
+  "commit": "c413381fe43ac9856be7bc2033d170a82df9c7de",
+  "readme_blob": "a9ff4d4c0e1c99308069d8ca5cdc22ff75751f29",
+  "scope": "README.md ## Results ranked table only",
+  "counts": {
+    "full": 81,
+    "partial_computer": 8,
+    "partial": 26,
+    "no_lean": 87
+  },
+  "total": 202
+}
