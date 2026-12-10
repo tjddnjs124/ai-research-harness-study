@@ -1,0 +1,486 @@
+{
+ "name": "quant-pilot",
+ "description": "Sanitized replay of a live quant research portfolio (7 strategy targets, 2026-12) through the lifecycle gates. Venue names, PnL, fees and local paths are intentionally omitted; the owner keeps the detailed case privately. Times approximate.",
+ "roles": {
+  "Primary": "integration and coordination",
+  "W1-capture": "public order-book capture",
+  "W2-arb": "cross-venue arbitrage engine",
+  "W3-leadlag": "lead-lag engine",
+  "W4-verify": "independent verifier: reconciliation, OOS split, 2x replay identity",
+  "W5-publish": "handoff and registry publication"
+ },
+ "events": [
+  {
+   "at": "2026-12-07T10:00:00+09:00",
+   "op": "propose",
+   "target": "arb-replay-venueB-first",
+   "args": {
+    "statement": "Two-venue inventory arbitrage replay, venue-B-first leg",
+    "author_role": "W2-arb"
+   }
+  },
+  {
+   "at": "2026-12-07T10:05:00+09:00",
+   "op": "eligible",
+   "target": "arb-replay-venueB-first",
+   "args": {
+    "checked": [
+     "prior-experiment search",
+     "previous session notes"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-09T22:20:00+09:00",
+   "op": "claim",
+   "target": "arb-replay-venueB-first",
+   "args": {
+    "role": "W2-arb",
+    "scope": "bounded replay on sealed data"
+   }
+  },
+  {
+   "at": "2026-12-10T13:40:00+09:00",
+   "op": "advance",
+   "target": "arb-replay-venueB-first",
+   "args": {
+    "state": "exploring"
+   }
+  },
+  {
+   "at": "2026-12-10T14:00:00+09:00",
+   "op": "advance",
+   "target": "arb-replay-venueB-first",
+   "args": {
+    "state": "rejected",
+    "why": "paper replay net negative after costs (numbers kept in private log)"
+   }
+  },
+  {
+   "at": "2026-12-07T11:00:00+09:00",
+   "op": "propose",
+   "target": "leadlag-faq-60s",
+   "args": {
+    "statement": "60s cross-venue lead-lag: signal venues A/B, execution venue C",
+    "author_role": "W3-leadlag"
+   }
+  },
+  {
+   "at": "2026-12-07T11:05:00+09:00",
+   "op": "eligible",
+   "target": "leadlag-faq-60s",
+   "args": {
+    "checked": [
+     "prior-experiment search",
+     "previous session notes"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-09T22:20:00+09:00",
+   "op": "claim",
+   "target": "leadlag-faq-60s",
+   "args": {
+    "role": "W3-leadlag",
+    "scope": "bounded replay on sealed data"
+   }
+  },
+  {
+   "at": "2026-12-10T13:40:00+09:00",
+   "op": "advance",
+   "target": "leadlag-faq-60s",
+   "args": {
+    "state": "exploring"
+   }
+  },
+  {
+   "at": "2026-12-10T15:00:00+09:00",
+   "op": "advance",
+   "target": "leadlag-faq-60s",
+   "args": {
+    "state": "parked",
+    "why": "blocked: needs full-sample rerun or cost confirmation (private log)"
+   }
+  },
+  {
+   "at": "2026-12-10T15:00:00+09:00",
+   "op": "release",
+   "target": "leadlag-faq-60s",
+   "args": {
+    "role": "W3-leadlag"
+   }
+  },
+  {
+   "at": "2026-12-09T20:00:00+09:00",
+   "op": "propose",
+   "target": "solo-lag",
+   "args": {
+    "statement": "Single-venue lag entry on execution venue C",
+    "author_role": "W3-leadlag"
+   }
+  },
+  {
+   "at": "2026-12-09T20:01:00+09:00",
+   "op": "eligible",
+   "target": "solo-lag",
+   "args": {
+    "checked": [
+     "prior-experiment search",
+     "previous session notes"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-09T20:02:00+09:00",
+   "op": "claim",
+   "target": "solo-lag",
+   "args": {
+    "role": "W3-leadlag",
+    "scope": "bounded replay on sealed data"
+   }
+  },
+  {
+   "at": "2026-12-09T21:00:00+09:00",
+   "op": "advance",
+   "target": "solo-lag",
+   "args": {
+    "state": "exploring"
+   }
+  },
+  {
+   "at": "2026-12-10T14:00:00+09:00",
+   "op": "advance",
+   "target": "solo-lag",
+   "args": {
+    "state": "rejected",
+    "why": "paper replay net negative after costs (numbers kept in private log)"
+   }
+  },
+  {
+   "at": "2026-12-10T12:00:00+09:00",
+   "op": "propose",
+   "target": "statarb-ewma60",
+   "args": {
+    "statement": "EWMA-baseline premium divergence entry, convergence exit",
+    "author_role": "W2-arb"
+   }
+  },
+  {
+   "at": "2026-12-10T12:01:00+09:00",
+   "op": "eligible",
+   "target": "statarb-ewma60",
+   "args": {
+    "checked": [
+     "prior-experiment search",
+     "previous session notes"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-10T12:02:00+09:00",
+   "op": "claim",
+   "target": "statarb-ewma60",
+   "args": {
+    "role": "W2-arb",
+    "scope": "bounded replay on sealed data"
+   }
+  },
+  {
+   "at": "2026-12-10T12:30:00+09:00",
+   "op": "advance",
+   "target": "statarb-ewma60",
+   "args": {
+    "state": "exploring"
+   }
+  },
+  {
+   "at": "2026-12-10T15:30:00+09:00",
+   "op": "advance",
+   "target": "statarb-ewma60",
+   "args": {
+    "state": "rejected",
+    "why": "paper replay net negative after costs (numbers kept in private log)"
+   }
+  },
+  {
+   "at": "2026-12-10T11:00:00+09:00",
+   "op": "propose",
+   "target": "maker-taker-hedge",
+   "args": {
+    "statement": "Maker on venue B, taker hedge on venue C",
+    "author_role": "W2-arb"
+   }
+  },
+  {
+   "at": "2026-12-10T11:01:00+09:00",
+   "op": "eligible",
+   "target": "maker-taker-hedge",
+   "args": {
+    "checked": [
+     "prior-experiment search",
+     "previous session notes"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-10T11:02:00+09:00",
+   "op": "claim",
+   "target": "maker-taker-hedge",
+   "args": {
+    "role": "W2-arb",
+    "scope": "bounded replay on sealed data"
+   }
+  },
+  {
+   "at": "2026-12-10T11:30:00+09:00",
+   "op": "advance",
+   "target": "maker-taker-hedge",
+   "args": {
+    "state": "exploring"
+   }
+  },
+  {
+   "at": "2026-12-10T14:30:00+09:00",
+   "op": "advance",
+   "target": "maker-taker-hedge",
+   "args": {
+    "state": "candidate",
+    "why": "small positive sample, latency-sensitive (private log)"
+   }
+  },
+  {
+   "at": "2026-12-10T14:40:00+09:00",
+   "op": "advance",
+   "target": "maker-taker-hedge",
+   "args": {
+    "state": "parked",
+    "why": "blocked: needs full-sample rerun or cost confirmation (private log)"
+   }
+  },
+  {
+   "at": "2026-12-10T14:40:00+09:00",
+   "op": "release",
+   "target": "maker-taker-hedge",
+   "args": {
+    "role": "W2-arb"
+   }
+  },
+  {
+   "at": "2026-12-09T22:00:00+09:00",
+   "op": "propose",
+   "target": "premium-reversion-btc",
+   "args": {
+    "statement": "Two-venue premium reversion, threshold entry, BTC",
+    "author_role": "W2-arb"
+   }
+  },
+  {
+   "at": "2026-12-09T22:01:00+09:00",
+   "op": "eligible",
+   "target": "premium-reversion-btc",
+   "args": {
+    "checked": [
+     "prior-experiment search",
+     "previous session notes"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-09T22:02:00+09:00",
+   "op": "claim",
+   "target": "premium-reversion-btc",
+   "args": {
+    "role": "W2-arb",
+    "scope": "bounded replay on sealed data"
+   }
+  },
+  {
+   "at": "2026-12-09T23:00:00+09:00",
+   "op": "advance",
+   "target": "premium-reversion-btc",
+   "args": {
+    "state": "exploring"
+   }
+  },
+  {
+   "at": "2026-12-10T13:40:00+09:00",
+   "op": "advance",
+   "target": "premium-reversion-btc",
+   "args": {
+    "state": "candidate",
+    "why": "small positive sample, latency-sensitive (private log)"
+   }
+  },
+  {
+   "at": "2026-12-10T14:00:00+09:00",
+   "op": "propose",
+   "target": "premium-reversion-dup",
+   "args": {
+    "statement": "Two-venue premium reversion, threshold entry, BTC",
+    "author_role": "W3-leadlag"
+   },
+   "expect_error": "duplicate exact target"
+  },
+  {
+   "at": "2026-12-10T15:00:00+09:00",
+   "op": "claim",
+   "target": "premium-reversion-btc",
+   "args": {
+    "role": "W3-leadlag",
+    "scope": "bounded replay on sealed data"
+   },
+   "expect_error": "active claim"
+  },
+  {
+   "at": "2026-12-10T15:10:00+09:00",
+   "op": "review",
+   "target": "premium-reversion-btc",
+   "args": {
+    "role": "W2-arb",
+    "verdict": "accept"
+   },
+   "expect_error": "independent"
+  },
+  {
+   "at": "2026-12-10T15:20:00+09:00",
+   "op": "publish",
+   "target": "premium-reversion-btc",
+   "args": {
+    "scope_limits": [
+     "vendor sample only",
+     "unrefereed"
+    ]
+   },
+   "expect_error": "no accepting independent review"
+  },
+  {
+   "at": "2026-12-10T16:50:00+09:00",
+   "op": "touch",
+   "target": "premium-reversion-btc",
+   "args": {
+    "role": "W2-arb"
+   }
+  },
+  {
+   "at": "2026-11-20T12:00:00+09:00",
+   "op": "propose",
+   "target": "liquidation-fade-e1",
+   "args": {
+    "statement": "Perp liquidation-cluster fade (vendor API sample)",
+    "author_role": "earlier-research"
+   }
+  },
+  {
+   "at": "2026-11-20T12:01:00+09:00",
+   "op": "eligible",
+   "target": "liquidation-fade-e1",
+   "args": {
+    "checked": [
+     "prior-experiment search",
+     "previous session notes"
+    ]
+   }
+  },
+  {
+   "at": "2026-11-20T12:02:00+09:00",
+   "op": "claim",
+   "target": "liquidation-fade-e1",
+   "args": {
+    "role": "earlier-research",
+    "scope": "bounded replay on sealed data"
+   }
+  },
+  {
+   "at": "2026-11-20T13:00:00+09:00",
+   "op": "advance",
+   "target": "liquidation-fade-e1",
+   "args": {
+    "state": "exploring"
+   }
+  },
+  {
+   "at": "2026-11-21T12:00:00+09:00",
+   "op": "advance",
+   "target": "liquidation-fade-e1",
+   "args": {
+    "state": "candidate",
+    "why": "small positive sample, latency-sensitive (private log)"
+   }
+  },
+  {
+   "at": "2026-11-21T13:00:00+09:00",
+   "op": "review",
+   "target": "liquidation-fade-e1",
+   "args": {
+    "role": "earlier-reviewer",
+    "verdict": "accept"
+   }
+  },
+  {
+   "at": "2026-11-21T14:00:00+09:00",
+   "op": "verify",
+   "target": "liquidation-fade-e1",
+   "args": {
+    "checks": [
+     {
+      "name": "original python backtest",
+      "status": "pass"
+     }
+    ]
+   }
+  },
+  {
+   "at": "2026-11-21T15:00:00+09:00",
+   "op": "publish",
+   "target": "liquidation-fade-e1",
+   "args": {
+    "scope_limits": [
+     "vendor sample only",
+     "unrefereed"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-10T10:00:00+09:00",
+   "op": "withdraw",
+   "target": "liquidation-fade-e1",
+   "args": {
+    "evidence": "re-audit: original sample truncated by vendor row cap; full sample shows no edge"
+   }
+  },
+  {
+   "at": "2026-12-10T21:00:00+09:00",
+   "op": "release_stale"
+  },
+  {
+   "at": "2026-12-10T21:00:00+09:00",
+   "op": "verify",
+   "target": "premium-reversion-btc",
+   "args": {
+    "checks": [
+     {
+      "name": "24h OOS (theta from first half)",
+      "status": "queued"
+     },
+     {
+      "name": "2x replay identical",
+      "status": "unrun"
+     }
+    ]
+   },
+   "expect_error": "not passed"
+  }
+ ],
+ "expected": {
+  "arb-replay-venueB-first": "rejected",
+  "leadlag-faq-60s": "parked",
+  "solo-lag": "rejected",
+  "statarb-ewma60": "rejected",
+  "maker-taker-hedge": "parked",
+  "premium-reversion-btc": "candidate",
+  "liquidation-fade-e1": "withdrawn"
+ },
+ "expected_stale_release_2026-12-10T21:00": [
+  "premium-reversion-btc"
+ ]
+}

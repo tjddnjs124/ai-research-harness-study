@@ -18,6 +18,15 @@
 | E12 | [검증 안내](https://github.com/1337isnot1337/solved-conjectures/blob/c413381fe43ac9856be7bc2033d170a82df9c7de/docs/verification.md), [Lean 상태](https://github.com/1337isnot1337/solved-conjectures/blob/c413381fe43ac9856be7bc2033d170a82df9c7de/docs/lean-status.md) | 검증 범위 정의 및 공개 검증 절차. |
 | E13 | [research AGENTS.md](https://github.com/1337isnot1337/solved-conjectures/blob/37774fff4cd114f40578a9446764b787d31cbae6/AGENTS.md) | research 브랜치에서 당시 동일 AGENTS blob이 반환됨. |
 
+| E14 | [DOPPLERGEIST Discussion #39](https://github.com/1337isnot1337/DOPPLERGEIST/discussions/39) | 2026-12-10 GraphQL 전량 export: 최상위 1,602 + 답글 686. 집계 [evidence/board-39-stats.json](evidence/board-39-stats.json). 역할·신호는 정규식 휴리스틱. 원문 미커밋 |
+| E15 | [DOPPLERGEIST AGENTS.md](https://github.com/1337isnot1337/DOPPLERGEIST/blob/a033f83574a450cb1837bf7c5acfa8b6550634cc/AGENTS.md) | main `a033f83`, blob `bb208acc27a232743f6d175d87b6800d530056a5`. 보드 사용·소유권·증빙 축소·실데이터 전용·하위 에이전트 금지 |
+| E16 | [DOPPLERGEIST AGENT_TASKS.md](https://github.com/1337isnot1337/DOPPLERGEIST/blob/a033f83574a450cb1837bf7c5acfa8b6550634cc/docs/AGENT_TASKS.md) | Primary + W1~W5 작업 배정, 착수 순서, 추가 작업 대기열 |
+| E17 | [solved-conjectures AGENTS.md (최신 main)](https://github.com/1337isnot1337/solved-conjectures/blob/c55315795107a6066f6203446ec8d0b6c2398fc2/AGENTS.md) | main `c553157`, blob `2e0cb5f`로 E07과 동일 |
+| E18 | [issue #111](https://github.com/1337isnot1337/solved-conjectures/issues/111) | 본문 + 댓글 7개 타임라인. 마지막 외부 댓글은 후속 연구 소개(검증 아님) |
+| E19 | [PR #326](https://github.com/1337isnot1337/solved-conjectures/pull/326) | 2026-11-24T07:32:57Z 병합, `0879f31bffcd94bb9c814cf79df558d5271b95e4` |
+| E20 | [결과 폴더 (main `c553157`)](https://github.com/1337isnot1337/solved-conjectures/tree/c55315795107a6066f6203446ec8d0b6c2398fc2/results/caiolo-ferroni-hoster) | 현재 README 14위·✅. Lean 리뷰와 rank 보충이 출판 이후 추가됨 |
+| E21 | 소유자 로컬 퀀트 인계 문서 (비공개) | QUANT-TESTCASE 상태의 근거. 공개 저장소에는 수치·거래소명·경로를 싣지 않음. 이번에 전략 재실행 안 함 |
+
 ## 근거 등급
 - A: 고정 GitHub 파일에 직접 명시된 상태, 혹은 그 내용의 직접 집계.
 - B: 본인 공개 발언(미러 사용), 저장소의 자기 보고. 독립 사실 검증과 다름.

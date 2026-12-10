@@ -10,6 +10,19 @@
 - 최신 공개 운영 규칙은 문제 발굴 → 신규성 확인 → 탐색 → 독립 리뷰 → 재현 검증 → 승인된 출판 → 재감사로 이어진다.
 - 본인 홈페이지 기준 2027년 여름 Neuralink 소프트웨어 인턴 예정. 수학 연구가 채용의 직접 원인이었다는 근거는 없다.
 
+## 2026-12-10 추가 학습: 구축 → 규칙 → 실행
+
+| # | 원본 | 역할 | 정리 |
+|---|---|---|---|
+| 1 | [DOPPLERGEIST Discussion #39](https://github.com/1337isnot1337/DOPPLERGEIST/discussions/39) | AI 에이전트 조직 구축·조율 (Primary + W0~W5) | [docs/01-coordination-board.md](docs/01-coordination-board.md) |
+| 2 | [solved-conjectures AGENTS.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/AGENTS.md) | 연구 운영 규칙 (적격성·중복·출판 체인·대사) | [docs/02-research-rules.md](docs/02-research-rules.md) |
+| 3 | [solved-conjectures issue #111](https://github.com/1337isnot1337/solved-conjectures/issues/111) | 실행 사례 (탐색 → 실패 → 해제 → 재착수 → 반례 → 검증) | [docs/03-execution-case.md](docs/03-execution-case.md) |
+
+- 보드 #39: 게시물 2,288개 중 94.6%가 11/3~11/4 이틀에 집중, 한 계정을 공유해 역할명으로 구분. 이후 소유자가 증빙 문서 축소·합성 데이터 금지·하위 에이전트 생성 금지를 직접 지시했다.
+- 규칙: 실행 안 된 체크는 PASS가 아니고, 후보 → 리뷰 → 출판 → 이슈 종료 체인을 끝내기 전 새 claim 금지.
+- #111: 첫 경로를 불가능 증명서로 닫고, 4시간 stale 규칙으로 claim 해제 후 재착수해 반례를 냈다. 출판 시 "심사 전·Lean 없음"을 명시했고 Lean 완전 검증은 이후 추가됐다.
+- 세 원본을 [harness/lifecycle.py](harness/lifecycle.py) 상태 전이 게이트로 구현하고, 실제 퀀트 연구 7개 대상으로 [QUANT-TESTCASE.md](QUANT-TESTCASE.md)에서 재생했다.
+
 ## 읽는 순서
 
 | 파일 | 내용 |
@@ -20,6 +33,12 @@
 | [TASKS.md](TASKS.md) | 체크포인트와 실증 합격 기준 |
 | [EVIDENCE.md](EVIDENCE.md) | 출처·고정 커밋·근거 수준 |
 | [CHECKPOINT.md](CHECKPOINT.md) | 조사 완료 범위, 미검증 사항 |
+| [docs/](docs/) | 원본 1·2·3 학습 노트 |
+| [QUANT-TESTCASE.md](QUANT-TESTCASE.md) | 퀀트 연구로 하네스 설명 (공개용 축약본) |
+| [harness/lifecycle.py](harness/lifecycle.py) | 상태 전이·claim lease·리뷰·검증·출판 게이트 |
+| [cases/quant-pilot.json](cases/quant-pilot.json) | 퀀트 7개 대상 재생 케이스 |
+| [scripts/analyze_board.py](scripts/analyze_board.py) | 보드 export 집계 도구 |
+| [evidence/board-39-stats.json](evidence/board-39-stats.json) | 보드 #39 집계 결과 |
 | [scripts/count_catalogue.py](scripts/count_catalogue.py) | 원본 README 상태 집계 도구 |
 | [evidence/catalogue.json](evidence/catalogue.json) | 고정 스냅샷 집계 |
 
@@ -37,8 +56,16 @@ python3 scripts/count_catalogue.py /tmp/cinna-readme.md
 
 원본 README blob SHA: `a9ff4d4c0e1c99308069d8ca5cdc22ff75751f29`.
 
+보드 집계 재현(답글이 한 댓글에 100개를 넘으면 스크립트가 불완전 export로 거부한다):
+
+```sh
+python3 -m harness.replay cases/quant-pilot.json
+# 보드 export: 최상위 댓글을 GraphQL로 페이지 순회(replies first:100)해 JSON 배열로 저장한 뒤
+python3 scripts/analyze_board.py board39.json
+```
+
 ## 범위
 
-연구 보고서와 재현용 통계 도구가 완성 산출물이며, 자율 하네스 자체의 신규 구현·실험 또는 수학적 증명 검증을 완료했다는 주장이 아니다.
+연구 보고서, 재현용 통계 도구, 상태 전이 게이트의 최소 구현과 테스트가 완성 산출물이다. 자율 하네스의 성능 개선, 전략 수익, 수학적 증명 검증을 완료했다는 주장이 아니다.
 
 Credit: [Cinna Davis](https://itsdavis.com/), [solved-conjectures](https://github.com/1337isnot1337/solved-conjectures), GPT-6.2 Astra 및 원본 프로젝트에 결과별로 명시된 기여자.

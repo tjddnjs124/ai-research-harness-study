@@ -45,3 +45,27 @@ flowchart TD
 검증: 누수 검사, walk-forward/OOS, 실제 수수료, latency, queue position, 부분체결, maker-only, 실패 및 stress 기록. 미리 정의한 검증용 데이터는 탐색 중 읽지 않는다. 실제 거래 주문 발행 없음.
 
 성과: 성과 후보보다 OOS에서 비용 차감 후 양수 순손익 및 강건성에 중점을 둔다. 동일 turnover·비용의 대조군과 비교한다.
+
+## 2026-12-10 보강: 세 원본에서 확정한 운영 규칙
+
+구현: [harness/lifecycle.py](harness/lifecycle.py), 테스트: [tests/test_lifecycle.py](tests/test_lifecycle.py).
+
+| 규칙 | 출처 | 구현 |
+|---|---|---|
+| 정확한 명제 기준 중복 거부 (이름이 달라도 같은 대상) | AGENTS.md 중복 게이트 | `propose` |
+| 적격성은 확인한 출처 목록이 있어야 통과 | AGENTS.md 적격성 게이트 | `mark_eligible` |
+| 대상당 활성 lease 1개, 기록된 작업이 lease를 갱신, 4시간 무활동이면 해제 | issue #111 stale release | `claim`, `advance`, `release_stale` |
+| 역할명 필수 (공유 계정 환경) | DOPPLERGEIST 보드 | `claim` |
+| 리뷰어 ≠ 작성자, 거절 리뷰는 exploring으로 되돌림 | AGENTS.md 1단계 | `review` |
+| queued·unrun·failed·cancelled ≠ PASS | AGENTS.md 3단계 | `verify` |
+| 출판은 수락 리뷰 + 검증 + 범위·한계 필수, 종결 시 lease 해제 | AGENTS.md 4·7단계 | `publish` |
+| 철회는 근거 필수, 기록 유지 | 11/29 감사 | `withdraw` |
+
+조율 프로토콜(코드 밖):
+
+1. 보고 첫 줄: 역할 · 대상 ID · 브랜치 · 커밋 · 다음 행동 · 응답이 필요한 역할.
+2. 체크포인트: 시작, 공유 인터페이스 변경 전, 병합 전, 종료. 장시간 작업은 4시간마다 대사(열린 후보·막힌 후보·출판 대기).
+3. 의존성은 게이트: 기다리는 동안 픽스처·어댑터 준비는 하되 mock으로 닫지 않는다. 실제 producer 출력으로 계약을 검사한다.
+4. 증빙 예산: "이 수치가 재현되는가"에 답하는 체크(입력 해시, 2회 실행 일치, 대사)만 남기고, 변경 없는 파일 재검증·감사의 감사·모든 산출물 해시는 하지 않는다(DOPPLERGEIST 소유자 지시).
+5. 권한: 작업자 생성, 보안·네트워크 설정, 수수료 가정, 실거래 권한은 사용자만 바꾼다.
+6. 검증하지 않은 전제는 의존성으로 명시하고 무조건적 결과로 부르지 않는다.

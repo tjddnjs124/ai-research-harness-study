@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-12-10 KST",
+  "repo": "1337isnot1337/DOPPLERGEIST",
+  "discussion": 39,
+  "main_commit": "a033f83574a450cb1837bf7c5acfa8b6550634cc",
+  "agents_md_blob": "bb208acc27a232743f6d175d87b6800d530056a5",
+  "method": "GraphQL export of all top-level comments (40/page) and up to 100 replies each; role and signal counts are regex heuristics on post text",
+  "summary": {
+    "top_level": 1602,
+    "replies": 686,
+    "posts": 2288,
+    "first": "2026-11-03T00:58:40Z",
+    "last": "2026-12-03T02:46:12Z",
+    "distinct_accounts": 8,
+    "owner_account_share": 0.9952,
+    "roles": {
+      "unlabelled": 1687,
+      "W4": 130,
+      "Primary": 124,
+      "W3": 79,
+      "W5": 72,
+      "W2": 66,
+      "W1": 53,
+      "W0": 51,
+      "Verifier": 12,
+      "Reviewer": 7,
+      "ad-hoc worker": 5,
+      "Coordinator": 2
+    },
+    "posts_by_day": {
+      "2026-11-03": 1687,
+      "2026-11-04": 477,
+      "2026-11-05": 3,
+      "2026-11-07": 3,
+      "2026-11-08": 7,
+      "2026-11-14": 95,
+      "2026-11-15": 2,
+      "2026-11-18": 2,
+      "2026-11-20": 1,
+      "2026-11-21": 2,
+      "2026-11-22": 6,
+      "2026-12-03": 3
+    },
+    "signals": {
+      "dependency": 501,
+      "handoff": 226,
+      "blocker": 86,
+      "failure_reported": 315,
+      "inconclusive": 147,
+      "user_directive": 35,
+      "acknowledgement": 140,
+      "question": 122,
+      "correction": 282,
+      "read_only_check": 468,
+      "claim": 318
+    },
+    "median_chars": 609
+  }
+}
