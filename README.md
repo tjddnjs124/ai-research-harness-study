@@ -1,5 +1,16 @@
 # AI Research Harness Study (Cinna Davis)
 
+## 2026-12-12 · [지속형 워커 심층 조사 전체 목차](study/README.md)
+
+Cinna Davis가 발표한 60개 워커와 워커당 하위 에이전트 10개의 공개 작업 기록을 추적했다. 실제 동시 실행 수와 비용은 확인되지 않았다.
+
+- [작업량](study/analysis/03-measurement.md) · 게시 후 6시간 이슈 171건과 PR 151건. 조사 시점 main 순위표 206건.
+- [출판 병목](study/analysis/04-integration.md) · 원고 19편의 공통 수정 경로와 282건 통합 후보를 대조했다. 후보는 조회 당시 미병합이다.
+- [실행 증거](study/evidence/reproduction.md) · 원본 유한 계산 두 건 재실행, 목록 3개 비교, 공개 메타데이터와 오프라인 테스트.
+- [12월 12일 첫 분석](docs/04-persistent-workers-2026-12-12.md) · [실무 적용 양식](study/operations/worksheet.md)
+
+## 이전 조사 기록 · 2026-12-10
+
 > 2026-12-10 KST 기준 독립 연구 보고서. Cinna Davis의 공개 연구 운영 방식을 분석하고 모델 독립적인 연구 하네스로 재구성한다. 원저자의 비공개 시스템을 복제하거나 공식 소스라고 주장하지 않는다.
 
 ## 핵심 결과

@@ -1,0 +1,133 @@
+{
+  "catalogue": {
+    "after": {
+      "computer": 8,
+      "full": 81,
+      "none": 90,
+      "partial": 27
+    },
+    "before": {
+      "computer": 8,
+      "full": 81,
+      "none": 87,
+      "partial": 26
+    },
+    "candidate": {
+      "computer": 8,
+      "full": 81,
+      "none": 166,
+      "partial": 27
+    }
+  },
+  "changes": [
+    {
+      "after": "none",
+      "before": "",
+      "candidate": "none",
+      "slug": "erdos-361"
+    },
+    {
+      "after": "none",
+      "before": "",
+      "candidate": "none",
+      "slug": "erdos-361-critical"
+    },
+    {
+      "after": "none",
+      "before": "",
+      "candidate": "none",
+      "slug": "erdos-584-strong-c6"
+    },
+    {
+      "after": "none",
+      "before": "",
+      "candidate": "none",
+      "slug": "erdos-917-critical-graphs"
+    },
+    {
+      "after": "partial",
+      "before": "none",
+      "candidate": "partial",
+      "slug": "feray-conjugate-power-word"
+    }
+  ],
+  "closed_merged": [
+    1386,
+    1389,
+    1449,
+    1466,
+    1545
+  ],
+  "events": 340,
+  "files_min_median_max_sum": [
+    11,
+    13,
+    17,
+    254
+  ],
+  "hourly_issue_pr": {
+    "-2": [
+      0,
+      0
+    ],
+    "-1": [
+      16,
+      2
+    ],
+    "0": [
+      54,
+      32
+    ],
+    "1": [
+      49,
+      49
+    ],
+    "2": [
+      19,
+      23
+    ],
+    "3": [
+      22,
+      19
+    ],
+    "4": [
+      18,
+      13
+    ],
+    "5": [
+      9,
+      15
+    ]
+  },
+  "merged_pr_seconds": [
+    [
+      1386,
+      746
+    ],
+    [
+      1389,
+      2897
+    ]
+  ],
+  "open_papers": 17,
+  "overlap": {
+    "integration_paths": 537,
+    "matches": 102,
+    "open_result_paths": 102,
+    "shared": {
+      ".github/workflows/verify.yml": 18,
+      "CONTENTS.md": 19,
+      "HISTORY.md": 19,
+      "README.md": 19,
+      "docs/lean-status.md": 19,
+      "docs/verification.md": 19,
+      "scripts/build_site.py": 19,
+      "site/search-aliases.json": 10
+    },
+    "unique": 120
+  },
+  "six_hours": [
+    171,
+    151
+  ]
+}
