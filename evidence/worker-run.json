@@ -1,0 +1,498 @@
+{
+  "synthetic": true,
+  "seed": 17,
+  "sha256": "c78d6a9ece3a40b910907132bf9abf1f9fbb54db9c8108a9662215025ea782e7",
+  "decision": "prioritize_verification",
+  "arms": [
+    {
+      "workers": 1,
+      "elapsed_s": 0.177265135,
+      "used_units": 24,
+      "budget": 24,
+      "reproduced": 12,
+      "per_second": 67.69520695651742,
+      "units_per_pass": 2.0,
+      "money_per_pass": null,
+      "requests": 13,
+      "duplicate_request_rate": 0.07692307692307693,
+      "duplicate_work_rate": 0.0,
+      "wait_median_ms": 0.5296000000000001,
+      "wait_p95_ms": 1.0488,
+      "results": [
+        {
+          "id": "cf4f14ab4f3d606a35e456c9a2b078651072f58f1a61af8a32845d96362def94",
+          "seconds": 1,
+          "reproduced": true,
+          "wait_ms": 0.733,
+          "signal_sum": 195,
+          "control_sum": 9,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            195,
+            9,
+            116,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "dbf948fbe13a70db3994c6608d7fc5619841036438c0dce0c5199efe9a27f3db",
+          "seconds": 2,
+          "reproduced": true,
+          "wait_ms": 0.7377,
+          "signal_sum": 169,
+          "control_sum": -9,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            169,
+            -9,
+            118,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "3aecaf2e55bb86d3ceb1e21753446811826dee6aa89bc701e249930ee084a029",
+          "seconds": 3,
+          "reproduced": true,
+          "wait_ms": 0.8232,
+          "signal_sum": 181,
+          "control_sum": -21,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            181,
+            -21,
+            116,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "f37887b1ab29519783d8c0377bc71ab5a1de2d03c5ce094d8e416f53a0c585f5",
+          "seconds": 4,
+          "reproduced": true,
+          "wait_ms": 1.0488,
+          "signal_sum": 188,
+          "control_sum": 0,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            188,
+            0,
+            135,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "937dc23b7730e257dd1c7e4e6958421b8b50be6df33e0c7d4fcdd9030e1251d2",
+          "seconds": 5,
+          "reproduced": true,
+          "wait_ms": 0.6041,
+          "signal_sum": 191,
+          "control_sum": 7,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            191,
+            7,
+            147,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "3e0a576c39070bf074c8f3547d26230b8d958089623f6c2c2e4b32bf330771e4",
+          "seconds": 6,
+          "reproduced": true,
+          "wait_ms": 0.4636,
+          "signal_sum": 175,
+          "control_sum": 29,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            175,
+            29,
+            148,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "9b660f90898f0db33925816d1372ee18a141b02b588af5d7847ac4d5396de029",
+          "seconds": 7,
+          "reproduced": true,
+          "wait_ms": 0.3438,
+          "signal_sum": 170,
+          "control_sum": 58,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            170,
+            58,
+            149,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "93ef89badcdcc5af9d56f07d2acf62164fac3bd47288fc88d7679eeae9f95812",
+          "seconds": 8,
+          "reproduced": true,
+          "wait_ms": 0.3406,
+          "signal_sum": 195,
+          "control_sum": 57,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            195,
+            57,
+            185,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "ea13fa22cfccfd1b1f84ea0056eacecdc4af98b7a0d68880c3147d30fc99bc73",
+          "seconds": 9,
+          "reproduced": true,
+          "wait_ms": 0.3503,
+          "signal_sum": 196,
+          "control_sum": 42,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            196,
+            42,
+            173,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "fa20f3e1fabbf798621fd0a36cb38faa7ef77000a892ea4cc928d088f4337f97",
+          "seconds": 10,
+          "reproduced": true,
+          "wait_ms": 0.2802,
+          "signal_sum": 204,
+          "control_sum": 42,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            204,
+            42,
+            172,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "03a2efe8989c9ed878a372270508167e384fc202777f5ac44bf92a603ac7fa74",
+          "seconds": 11,
+          "reproduced": true,
+          "wait_ms": 0.2233,
+          "signal_sum": 225,
+          "control_sum": 49,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            225,
+            49,
+            174,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "369eef7ac838ba692ee9221b2d5b6246579e2d709a4bc3b2ccb03a6fe9de0fe0",
+          "seconds": 12,
+          "reproduced": true,
+          "wait_ms": 0.5956,
+          "signal_sum": 210,
+          "control_sum": 44,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            210,
+            44,
+            179,
+            135,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 3,
+      "elapsed_s": 0.193312789,
+      "used_units": 24,
+      "budget": 24,
+      "reproduced": 12,
+      "per_second": 62.0755619019081,
+      "units_per_pass": 2.0,
+      "money_per_pass": null,
+      "requests": 13,
+      "duplicate_request_rate": 0.07692307692307693,
+      "duplicate_work_rate": 0.0,
+      "wait_median_ms": 8.0565,
+      "wait_p95_ms": 10.4886,
+      "results": [
+        {
+          "id": "cf4f14ab4f3d606a35e456c9a2b078651072f58f1a61af8a32845d96362def94",
+          "seconds": 1,
+          "reproduced": true,
+          "wait_ms": 0.7833,
+          "signal_sum": 195,
+          "control_sum": 9,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            195,
+            9,
+            116,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "dbf948fbe13a70db3994c6608d7fc5619841036438c0dce0c5199efe9a27f3db",
+          "seconds": 2,
+          "reproduced": true,
+          "wait_ms": 1.045,
+          "signal_sum": 169,
+          "control_sum": -9,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            169,
+            -9,
+            118,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "3aecaf2e55bb86d3ceb1e21753446811826dee6aa89bc701e249930ee084a029",
+          "seconds": 3,
+          "reproduced": true,
+          "wait_ms": 1.0055,
+          "signal_sum": 181,
+          "control_sum": -21,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            181,
+            -21,
+            116,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "f37887b1ab29519783d8c0377bc71ab5a1de2d03c5ce094d8e416f53a0c585f5",
+          "seconds": 4,
+          "reproduced": true,
+          "wait_ms": 5.7617,
+          "signal_sum": 188,
+          "control_sum": 0,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            188,
+            0,
+            135,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "937dc23b7730e257dd1c7e4e6958421b8b50be6df33e0c7d4fcdd9030e1251d2",
+          "seconds": 5,
+          "reproduced": true,
+          "wait_ms": 5.6431,
+          "signal_sum": 191,
+          "control_sum": 7,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            191,
+            7,
+            147,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "3e0a576c39070bf074c8f3547d26230b8d958089623f6c2c2e4b32bf330771e4",
+          "seconds": 6,
+          "reproduced": true,
+          "wait_ms": 8.0912,
+          "signal_sum": 175,
+          "control_sum": 29,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            175,
+            29,
+            148,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "9b660f90898f0db33925816d1372ee18a141b02b588af5d7847ac4d5396de029",
+          "seconds": 7,
+          "reproduced": true,
+          "wait_ms": 10.0006,
+          "signal_sum": 170,
+          "control_sum": 58,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            170,
+            58,
+            149,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "93ef89badcdcc5af9d56f07d2acf62164fac3bd47288fc88d7679eeae9f95812",
+          "seconds": 8,
+          "reproduced": true,
+          "wait_ms": 8.7903,
+          "signal_sum": 195,
+          "control_sum": 57,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            195,
+            57,
+            185,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "ea13fa22cfccfd1b1f84ea0056eacecdc4af98b7a0d68880c3147d30fc99bc73",
+          "seconds": 9,
+          "reproduced": true,
+          "wait_ms": 8.0218,
+          "signal_sum": 196,
+          "control_sum": 42,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            196,
+            42,
+            173,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "fa20f3e1fabbf798621fd0a36cb38faa7ef77000a892ea4cc928d088f4337f97",
+          "seconds": 10,
+          "reproduced": true,
+          "wait_ms": 10.4886,
+          "signal_sum": 204,
+          "control_sum": 42,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            204,
+            42,
+            172,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "03a2efe8989c9ed878a372270508167e384fc202777f5ac44bf92a603ac7fa74",
+          "seconds": 11,
+          "reproduced": true,
+          "wait_ms": 9.0953,
+          "signal_sum": 225,
+          "control_sum": 49,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            225,
+            49,
+            174,
+            135,
+            87
+          ]
+        },
+        {
+          "id": "369eef7ac838ba692ee9221b2d5b6246579e2d709a4bc3b2ccb03a6fe9de0fe0",
+          "seconds": 12,
+          "reproduced": true,
+          "wait_ms": 10.3134,
+          "signal_sum": 210,
+          "control_sum": 44,
+          "partial_entries": 87,
+          "residual_units": 135,
+          "net_ticks": null,
+          "execution": "hold",
+          "check": [
+            210,
+            44,
+            179,
+            135,
+            87
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # AI Research Harness Study (Cinna Davis)
 
+## [가설 등록 및 워커 비교 실행하기](docs/workers.md)
+
+가설별 담당 등록, 하위 실험·실패 이력, 첫 댓글 인계, 예측과 체결 판정 분리, 동일 예산의 단일·병렬 비교를 지원한다. [6회 합성 실험](evidence/worker-trials.json)에서는 검증 대기가 늘어 확대를 보류했다.
+
 ## 2026-12-12 · [지속형 워커 심층 조사 전체 목차](study/README.md)
 
 Cinna Davis가 발표한 60개 워커와 워커당 하위 에이전트 10개의 공개 작업 기록을 추적했다. 실제 동시 실행 수와 비용은 확인되지 않았다.

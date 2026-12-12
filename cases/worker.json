@@ -1,0 +1,11 @@
+{
+  "target": "upbit-coinone-btc-krw-leadlag",
+  "scope": "업비트 체결 방향이 1초 후 코인원 중간가격 변화를 예측하는가",
+  "pair": "BTC/KRW",
+  "signal": "upbit signed trade to coinone midpoint by receive time",
+  "horizon_ms": 1000,
+  "execution": "maker-only two-sided flat roundtrip v1",
+  "data_snapshot": "synthetic-v1-seed17",
+  "next_action": "동일 시간대 무작위 신호 대조군과 비교",
+  "unresolved": "실제 수신 시각 데이터에서 재현되는가"
+}

@@ -1,0 +1,250 @@
+{
+  "medians": {
+    "1": {
+      "per_second": 71.81930754596449,
+      "wait_median_ms": 0.63385,
+      "wait_p95_ms": 1.1084999999999998,
+      "units_per_pass": 2.0,
+      "duplicate_work_rate": 0.0,
+      "reproduced": 12.0
+    },
+    "3": {
+      "per_second": 70.95799536535478,
+      "wait_median_ms": 3.1925,
+      "wait_p95_ms": 7.760050000000001,
+      "units_per_pass": 2.0,
+      "duplicate_work_rate": 0.0,
+      "reproduced": 12.0
+    }
+  },
+  "runs": [
+    {
+      "synthetic": true,
+      "seed": 17,
+      "sha256": "c78d6a9ece3a40b910907132bf9abf1f9fbb54db9c8108a9662215025ea782e7",
+      "decision": "hold_throughput",
+      "arms": [
+        {
+          "workers": 1,
+          "elapsed_s": 0.188050964,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 63.812488618776776,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 0.89105,
+          "wait_p95_ms": 1.4292
+        },
+        {
+          "workers": 3,
+          "elapsed_s": 0.197083635,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 60.887856061717144,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 0.87605,
+          "wait_p95_ms": 1.2496
+        }
+      ]
+    },
+    {
+      "synthetic": true,
+      "seed": 17,
+      "sha256": "c78d6a9ece3a40b910907132bf9abf1f9fbb54db9c8108a9662215025ea782e7",
+      "decision": "prioritize_verification",
+      "arms": [
+        {
+          "workers": 3,
+          "elapsed_s": 0.172202664,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 69.6853330910142,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 1.5618500000000002,
+          "wait_p95_ms": 6.8032
+        },
+        {
+          "workers": 1,
+          "elapsed_s": 0.160201082,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 74.90586112271077,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 0.3412,
+          "wait_p95_ms": 0.7126
+        }
+      ]
+    },
+    {
+      "synthetic": true,
+      "seed": 17,
+      "sha256": "c78d6a9ece3a40b910907132bf9abf1f9fbb54db9c8108a9662215025ea782e7",
+      "decision": "prioritize_verification",
+      "arms": [
+        {
+          "workers": 1,
+          "elapsed_s": 0.182381502,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 65.79614636576466,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 1.19345,
+          "wait_p95_ms": 1.2415
+        },
+        {
+          "workers": 3,
+          "elapsed_s": 0.162565236,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 73.81652003384045,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 4.82315,
+          "wait_p95_ms": 8.7169
+        }
+      ]
+    },
+    {
+      "synthetic": true,
+      "seed": 17,
+      "sha256": "c78d6a9ece3a40b910907132bf9abf1f9fbb54db9c8108a9662215025ea782e7",
+      "decision": "prioritize_verification",
+      "arms": [
+        {
+          "workers": 3,
+          "elapsed_s": 0.171380266,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 70.0197302762968,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 6.7578499999999995,
+          "wait_p95_ms": 8.7983
+        },
+        {
+          "workers": 1,
+          "elapsed_s": 0.17112428,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 70.1244732775501,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 0.37665000000000004,
+          "wait_p95_ms": 0.7831
+        }
+      ]
+    },
+    {
+      "synthetic": true,
+      "seed": 17,
+      "sha256": "c78d6a9ece3a40b910907132bf9abf1f9fbb54db9c8108a9662215025ea782e7",
+      "decision": "prioritize_verification",
+      "arms": [
+        {
+          "workers": 1,
+          "elapsed_s": 0.161047126,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 74.51235112385675,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 0.3237,
+          "wait_p95_ms": 1.128
+        },
+        {
+          "workers": 3,
+          "elapsed_s": 0.166907151,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 71.89626045441277,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 0.9954500000000001,
+          "wait_p95_ms": 1.7016
+        }
+      ]
+    },
+    {
+      "synthetic": true,
+      "seed": 17,
+      "sha256": "c78d6a9ece3a40b910907132bf9abf1f9fbb54db9c8108a9662215025ea782e7",
+      "decision": "prioritize_verification",
+      "arms": [
+        {
+          "workers": 3,
+          "elapsed_s": 0.165138046,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 72.66647686990314,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 6.5151,
+          "wait_p95_ms": 9.0889
+        },
+        {
+          "workers": 1,
+          "elapsed_s": 0.163233899,
+          "used_units": 24,
+          "budget": 24,
+          "reproduced": 12,
+          "per_second": 73.51414181437889,
+          "units_per_pass": 2.0,
+          "money_per_pass": null,
+          "requests": 13,
+          "duplicate_request_rate": 0.07692307692307693,
+          "duplicate_work_rate": 0.0,
+          "wait_median_ms": 0.97905,
+          "wait_p95_ms": 1.089
+        }
+      ]
+    }
+  ]
+}
