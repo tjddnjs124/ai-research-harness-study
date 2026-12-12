@@ -1,0 +1,74 @@
+{
+  "cf4f14ab4f3d606a35e456c9a2b078651072f58f1a61af8a32845d96362def94": {
+    "id": "cf4f14ab4f3d606a35e456c9a2b078651072f58f1a61af8a32845d96362def94",
+    "target": "upbit-coinone-btc-krw-leadlag",
+    "scope": "업비트 체결 방향이 1초 후 코인원 중간가격 변화를 예측하는가",
+    "definition": {
+      "pair": "BTC/KRW",
+      "signal": "upbit signed trade to coinone midpoint by receive time",
+      "horizon_ms": 1000,
+      "execution": "maker-only two-sided flat roundtrip v1",
+      "data_snapshot": "synthetic-v1-seed17"
+    },
+    "owner": null,
+    "data_snapshot": "synthetic-v1-seed17",
+    "last_commit": "547d77e35f71049292e9fa3d160d95eae76ecd05",
+    "evidence": [
+      "evidence/worker-run.json",
+      "evidence/worker-trials.json",
+      "docs/workers.md"
+    ],
+    "unresolved": "독립 에피소드별 잔량 합계 135단위. 실데이터 재현 미실시",
+    "next_action": "동결한 수신 시각 데이터로 대조군 재검증 및 잔량 처리 검토",
+    "prediction": "pass",
+    "execution": "pending",
+    "review": "pending",
+    "publication": "pending",
+    "experiments": [
+      {
+        "params": {
+          "seed": 17,
+          "arrival_ms": 100,
+          "queue": 2,
+          "order_units": 3
+        },
+        "command": "python3 -m harness.capacity",
+        "commit": "547d77e35f71049292e9fa3d160d95eae76ecd05",
+        "evidence": [
+          "evidence/worker-run.json",
+          "evidence/worker-trials.json",
+          "docs/workers.md"
+        ],
+        "prediction": "pass",
+        "execution": "pending",
+        "reason": "합성 입력만 검증. 미청산 잔량으로 순손익 판정 보류",
+        "unresolved": "독립 에피소드별 잔량 합계 135단위. 실데이터 재현 미실시",
+        "next_action": "동결한 수신 시각 데이터로 대조군 재검증 및 잔량 처리 검토",
+        "author": "fixture-runner",
+        "at": "2026-12-12T08:45:15.155966+00:00",
+        "review": null
+      }
+    ],
+    "history": [
+      [
+        "2026-12-12T08:45:15.073317+00:00",
+        "fixture-runner",
+        "claim",
+        0
+      ],
+      [
+        "2026-12-12T08:45:15.155966+00:00",
+        "fixture-runner",
+        "record",
+        1
+      ],
+      [
+        "2026-12-12T08:45:15.220136+00:00",
+        "fixture-runner",
+        "release",
+        1
+      ]
+    ],
+    "touched": "2026-12-12T08:45:15.220136+00:00"
+  }
+}

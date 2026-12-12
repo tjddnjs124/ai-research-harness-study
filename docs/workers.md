@@ -57,6 +57,19 @@ python3 -m harness.workers release --actor fixture-runner
 4. 예측은 pass 또는 fail, 체결은 pass·fail·pending이다. fail이면 실패 조건과 재현 명령을 남긴다. 체결 pass는 `checks` 안의 `latency, queue, partial_fill, fees, flat_inventory`가 모두 true이고 `net_pnl`이 유한한 양수일 때만 기록된다. 일반 record는 제출자의 보고를 형식 검증한다. 실거래 원장을 자동 감사하는 기능은 없다.
 5. `python3 -m harness.workers review --spec my.json --actor W2 --input review.json`을 사용한다. 입력 예시는 `{"run":1,"verdict":"pass","receipt":"검토 근거 경로 또는 커밋"}`이다. 현재 담당자와 작성자의 자기 검토, 이전 실험 승인을 거절한다. 새 실험은 review와 publication을 pending으로 초기화한다. 역할명은 본인 인증이 아니다. 기존 [출판 절차](../harness/lifecycle.py)를 대체하거나 자동 승인하지 않는다.
 
+## 예시 이슈에서 재개하기
+
+[이슈 #1 인계 댓글](https://github.com/tjddnjs124/ai-research-harness-study/issues/1#issuecomment-7648572121)에 해당하는 [합성 실험 원장](../evidence/worker-checkpoint.json)은 담당 해제 직후의 초기 스냅샷이다. 새 경로로 복사하여 아래와 같이 확인한다. 이미 작업 중인 최신 원장에 덮어쓰지 않는다. 이후 GitHub 댓글 버전이 더 높으면 최신 원장을 확보한 뒤 계속한다.
+
+```sh
+d=$(mktemp -d)
+cp evidence/worker-checkpoint.json "$d/ledger.json"
+python3 -m harness.handoff --ledger "$d/ledger.json"
+python3 -m harness.workers claim --ledger "$d/ledger.json" --actor W2
+```
+
+실데이터로 바꾸면 가설 ID도 바뀌므로 별도의 이슈로 관리한다.
+
 ## GitHub 첫 댓글
 
 `python3 -m harness.handoff --spec my.json`은 미리보기다. 첫 줄의 HTML 식별자를 이 저장소의 해당 이슈 본문에 넣어 연결한다. 인증된 GitHub CLI에서 `python3 -m harness.handoff --spec my.json --sync 이슈번호`를 실행하면 첫 댓글이 없을 때 생성하고, 동일 식별자의 첫 댓글은 갱신한다. 같은 내용은 쓰지 않는다. 관련 없는 댓글·더 오래된 로컬 버전은 거절한다. 마지막에 GitHub에서 다시 읽어 확인한다.
